@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+networkx
+openpyxl
+Sastrawi
+wordcloud
+emoji
+transformers
+ipython
